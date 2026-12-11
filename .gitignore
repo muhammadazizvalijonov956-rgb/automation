@@ -1,0 +1,11 @@
+cd "C:\Users\ronal\OneDrive\Documents\instagram\Automate\MediaFactory"
+
+@"
+node_modules/
+dist/
+.env
+output/
+data/
+*.sqlite
+*.db
+"@ | Out-File -Encoding utf8 .gitignore
